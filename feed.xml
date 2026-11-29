@@ -4647,5 +4647,14 @@
       <itunes:duration>00:45:52</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Rab Yosef Perets- Encendido de la Janukiya erev Shabat</title>
+      <description>Rab Yosef Perets- Encendido de la Janukiya erev Shabat</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/shiurim-familia-perets/Rab%20Yosef%20Perets-%20Encendido%20de%20la%20Janukiya%20erev%20Shabat.mp3" length="1330604" type="audio/mpeg"/>
+      <guid isPermaLink="false">Rab Yosef Perets- Encendido de la Janukiya erev Shabat.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 07:56:44 -0000</pubDate>
+      <itunes:duration>00:01:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 	</channel>
 </rss>
