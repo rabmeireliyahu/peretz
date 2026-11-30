@@ -4692,5 +4692,14 @@
       <itunes:duration>00:03:49</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Rab Yosef Perets- Halajot de Barej Alenu</title>
+      <description>Rab Yosef Perets- Halajot de Barej Alenu</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/shiurim-familia-perets/Rab%20Yosef%20Perets-%20Halajot%20de%20Barej%20Alenu.mp3" length="1407404" type="audio/mpeg"/>
+      <guid isPermaLink="false">Rab Yosef Perets- Halajot de Barej Alenu.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 07:50:14 -0000</pubDate>
+      <itunes:duration>00:01:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 	</channel>
 </rss>
