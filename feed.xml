@@ -4782,5 +4782,23 @@
       <itunes:duration>00:03:20</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Rab Yosef Perets- Encendido de la Janukiya en Motzae shabat</title>
+      <description>Rab Yosef Perets- Encendido de la Janukiya en Motzae shabat</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/shiurim-familia-perets/Rab%20Yosef%20Perets-%20Encendido%20de%20la%20Janukiya%20en%20Motzae%20shabat.mp3" length="301100" type="audio/mpeg"/>
+      <guid isPermaLink="false">Rab Yosef Perets- Encendido de la Janukiya en Motzae shabat.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 12:44:53 -0000</pubDate>
+      <itunes:duration>00:00:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rab Yosef Perets- Las sufganiot deben ser bishul Israel</title>
+      <description>Rab Yosef Perets- Las sufganiot deben ser bishul Israel</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/shiurim-familia-perets/Rab%20Yosef%20Perets-%20Las%20sufganiot%20deben%20ser%20bishul%20Israel.mp3" length="754604" type="audio/mpeg"/>
+      <guid isPermaLink="false">Rab Yosef Perets- Las sufganiot deben ser bishul Israel.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 12:44:58 -0000</pubDate>
+      <itunes:duration>00:00:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 	</channel>
 </rss>
