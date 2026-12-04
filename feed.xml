@@ -4935,5 +4935,23 @@
       <itunes:duration>00:04:12</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Parasha Vayeshev</title>
+      <description>Parasha Vayeshev</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/shiurim-familia-perets/Parasha%20Vayeshev.mp3" length="4453007" type="audio/mpeg"/>
+      <guid isPermaLink="false">Parasha Vayeshev.mp3</guid>
+      <pubDate>Fri, 04 Dec 2026 13:55:58 -0000</pubDate>
+      <itunes:duration>00:04:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Haftara (Shabat que cae 1er dia de Januka)</title>
+      <description>Haftara (Shabat que cae 1er dia de Januka)</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/shiurim-familia-perets/Haftara%20%28Shabat%20que%20cae%201er%20dia%20de%20Januka%29.mp3" length="4465295" type="audio/mpeg"/>
+      <guid isPermaLink="false">Haftara (Shabat que cae 1er dia de Januka).mp3</guid>
+      <pubDate>Fri, 04 Dec 2026 13:56:04 -0000</pubDate>
+      <itunes:duration>00:04:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 	</channel>
 </rss>
