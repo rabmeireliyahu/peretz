@@ -5133,5 +5133,23 @@
       <itunes:duration>00:04:17</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Parashat Mikez Januca</title>
+      <description>Parashat Mikez Januca</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/shiurim-familia-perets/Parashat%20Mikez%20Januca.mp3" length="2771756" type="audio/mpeg"/>
+      <guid isPermaLink="false">Parashat Mikez Januca.mp3</guid>
+      <pubDate>Fri, 11 Dec 2026 15:58:48 -0000</pubDate>
+      <itunes:duration>00:02:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Halaja del dia Rosh jodesh y Januca</title>
+      <description>Halaja del dia Rosh jodesh y Januca</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/shiurim-familia-perets/Halaja%20del%20dia%20Rosh%20jodesh%20y%20Januca.mp3" length="2888108" type="audio/mpeg"/>
+      <guid isPermaLink="false">Halaja del dia Rosh jodesh y Januca.mp3</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:01 -0000</pubDate>
+      <itunes:duration>00:03:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 	</channel>
 </rss>
