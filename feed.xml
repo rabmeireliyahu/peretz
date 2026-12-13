@@ -5160,5 +5160,23 @@
       <itunes:duration>00:00:34</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Rab Yosef Perets Januka preguntas interesantes p2</title>
+      <description>Rab Yosef Perets Januka preguntas interesantes p2</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/shiurim-familia-perets/Rab%20Yosef%20Perets%20Januka%20preguntas%20interesantes%20p2.mp3" length="44276780" type="audio/mpeg"/>
+      <guid isPermaLink="false">Rab Yosef Perets Januka preguntas interesantes p2.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 16:24:44 -0000</pubDate>
+      <itunes:duration>00:46:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>הרב מיכאל פרץ הלכות שבת בעיון סימן שסג סעיף כג</title>
+      <description>הרב מיכאל פרץ הלכות שבת בעיון סימן שסג סעיף כג</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/shiurim-familia-perets/%D7%94%D7%A8%D7%91%20%D7%9E%D7%99%D7%9B%D7%90%D7%9C%20%D7%A4%D7%A8%D7%A5%20%D7%94%D7%9C%D7%9B%D7%95%D7%AA%20%D7%A9%D7%91%D7%AA%20%D7%91%D7%A2%D7%99%D7%95%D7%9F%20%D7%A1%D7%99%D7%9E%D7%9F%20%D7%A9%D7%A1%D7%92%20%D7%A1%D7%A2%D7%99%D7%A3%20%D7%9B%D7%92.mp3" length="16856795" type="audio/mpeg"/>
+      <guid isPermaLink="false">הרב מיכאל פרץ הלכות שבת בעיון סימן שסג סעיף כג.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 16:24:47 -0000</pubDate>
+      <itunes:duration>00:46:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 	</channel>
 </rss>
