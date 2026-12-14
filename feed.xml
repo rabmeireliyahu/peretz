@@ -5178,5 +5178,14 @@
       <itunes:duration>00:46:29</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Rab Yosef Perets- Hay que revisar un tefilin de un fallecido para usarlo</title>
+      <description>Rab Yosef Perets- Hay que revisar un tefilin de un fallecido para usarlo</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/shiurim-familia-perets/Rab%20Yosef%20Perets-%20Hay%20que%20revisar%20un%20tefilin%20de%20un%20fallecido%20para%20usarlo.mp3" length="376364" type="audio/mpeg"/>
+      <guid isPermaLink="false">Rab Yosef Perets- Hay que revisar un tefilin de un fallecido para usarlo.mp3</guid>
+      <pubDate>Mon, 14 Dec 2026 10:14:16 -0000</pubDate>
+      <itunes:duration>00:00:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 	</channel>
 </rss>
