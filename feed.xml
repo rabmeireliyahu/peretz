@@ -5394,5 +5394,32 @@
       <itunes:duration>00:00:31</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>EL ANTÍDOTO A PARA LAS DISCUSIONES</title>
+      <description>EL ANTÍDOTO A PARA LAS DISCUSIONES</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/shiurim-familia-perets/EL%20ANT%C3%8DDOTO%20A%20PARA%20LAS%20DISCUSIONES.mp3" length="6146732" type="audio/mpeg"/>
+      <guid isPermaLink="false">EL ANTÍDOTO A PARA LAS DISCUSIONES.mp3</guid>
+      <pubDate>Fri, 18 Dec 2026 13:46:36 -0000</pubDate>
+      <itunes:duration>00:06:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>VAYIGASH LA JUGADA DE YOSEF</title>
+      <description>VAYIGASH LA JUGADA DE YOSEF</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/shiurim-familia-perets/VAYIGASH%20LA%20JUGADA%20DE%20YOSEF.mp3" length="17860549" type="audio/mpeg"/>
+      <guid isPermaLink="false">VAYIGASH LA JUGADA DE YOSEF.mp3</guid>
+      <pubDate>Fri, 18 Dec 2026 13:46:38 -0000</pubDate>
+      <itunes:duration>00:49:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Parasha y Haftara Vaigash - Rav Akiva Perets</title>
+      <description>Parasha y Haftara Vaigash - Rav Akiva Perets</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/shiurim-familia-perets/Parasha%20y%20Haftara%20Vaigash%20-%20Rav%20Akiva%20Perets.mp3" length="11117563" type="audio/mpeg"/>
+      <guid isPermaLink="false">Parasha y Haftara Vaigash - Rav Akiva Perets.mp3</guid>
+      <pubDate>Fri, 18 Dec 2026 13:46:39 -0000</pubDate>
+      <itunes:duration>00:30:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 	</channel>
 </rss>
