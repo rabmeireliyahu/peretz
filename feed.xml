@@ -5385,5 +5385,14 @@
       <itunes:duration>00:10:18</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Rab Yosef Perets- Una persona que esta haciendo amida sobre un animal</title>
+      <description>Rab Yosef Perets- Una persona que esta haciendo amida sobre un animal</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/shiurim-familia-perets/Rab%20Yosef%20Perets-%20Una%20persona%20que%20esta%20haciendo%20amida%20sobre%20un%20animal.mp3" length="511916" type="audio/mpeg"/>
+      <guid isPermaLink="false">Rab Yosef Perets- Una persona que esta haciendo amida sobre un animal.mp3</guid>
+      <pubDate>Fri, 18 Dec 2026 09:59:30 -0000</pubDate>
+      <itunes:duration>00:00:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 	</channel>
 </rss>
